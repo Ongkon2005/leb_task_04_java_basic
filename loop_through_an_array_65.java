@@ -1,0 +1,9 @@
+public class loop_through_an_array_65 {
+     public static void main(String[] args) {
+    String[] seats = {"Jenny", "Liam", "Angie", "Bo"};
+
+    for (int i = 0; i < seats.length; i++) {
+      System.out.println("Seat number " + i + " is taken by " + seats[i]);
+    }
+  }
+}
